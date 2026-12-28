@@ -2,7 +2,8 @@ __pycache__/
 *.pyc
 .venv/
 .env
-data/
+/data/
+backend/data/
 *.db
 node_modules/
 frontend/dist/
