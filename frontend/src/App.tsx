@@ -335,7 +335,7 @@ export default function App() {
                       <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
                       <XAxis dataKey="name" tick={{ fill: '#94a3b8', fontSize: 10 }} />
                       <YAxis domain={[0, 100]} tick={{ fill: '#94a3b8', fontSize: 10 }} />
-                      <Tooltip contentStyle={{ background: '#0f172a', border: '1px solid #334155', fontSize: 11 }} />
+                      <Tooltip cursor={{ fill: 'rgba(148,163,184,0.08)' }} contentStyle={{ background: '#0f172a', border: '1px solid #334155', fontSize: 11 }} />
                       <Legend wrapperStyle={{ fontSize: 11 }} />
                       <Bar dataKey="Faithfulness" fill="#10b981" />
                       <Bar dataKey="Relevancy" fill="#38bdf8" />
@@ -371,12 +371,12 @@ export default function App() {
 
         {tab === 'guardrails' && (
           <div className="grid gap-4 lg:grid-cols-2">
-            <div className="space-y-3 rounded-xl border border-slate-800 bg-slate-900/60 p-4">
+            <div className="min-w-0 space-y-3 rounded-xl border border-slate-800 bg-slate-900/60 p-4">
               <h2 className="text-xs font-semibold uppercase tracking-wider text-slate-400">Red-Team Guardrail Tester</h2>
               <textarea value={guardText} onChange={(e) => setGuardText(e.target.value)} rows={4} className="w-full rounded-lg border border-slate-800 bg-slate-950 p-2.5 text-xs" />
               <button onClick={testGuard} className="rounded-lg bg-emerald-500 px-4 py-2 text-xs font-semibold text-slate-950">Run PII & Injection Shield</button>
               {guardOut && (
-                <pre className="overflow-auto rounded-lg border border-slate-800 bg-slate-950 p-3 font-mono text-[11px] text-slate-200">{JSON.stringify(guardOut, null, 2)}</pre>
+                <pre className="max-w-full overflow-x-auto whitespace-pre-wrap break-words rounded-lg border border-slate-800 bg-slate-950 p-3 font-mono text-[11px] text-slate-200">{JSON.stringify(guardOut, null, 2)}</pre>
               )}
             </div>
             <div className="rounded-xl border border-slate-800 bg-slate-900/60 p-4">
