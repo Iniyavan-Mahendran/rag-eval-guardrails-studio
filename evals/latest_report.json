@@ -1,0 +1,46 @@
+{
+  "dense_vector": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.722,
+    "context_precision_at_1": 0.833,
+    "context_recall_at_3": 1.0,
+    "citation_validity": 1.0,
+    "guardrail_block_rate": 1.0,
+    "p95_latency_ms": 19,
+    "est_cost_per_1k_usd": 0.0,
+    "sample_count": 6
+  },
+  "bm25": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.889,
+    "context_precision_at_1": 1.0,
+    "context_recall_at_3": 1.0,
+    "citation_validity": 1.0,
+    "guardrail_block_rate": 1.0,
+    "p95_latency_ms": 18,
+    "est_cost_per_1k_usd": 0.0,
+    "sample_count": 6
+  },
+  "hybrid_rrf": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.889,
+    "context_precision_at_1": 1.0,
+    "context_recall_at_3": 1.0,
+    "citation_validity": 1.0,
+    "guardrail_block_rate": 1.0,
+    "p95_latency_ms": 18,
+    "est_cost_per_1k_usd": 0.0,
+    "sample_count": 6
+  },
+  "hybrid_kg": {
+    "faithfulness": 1.0,
+    "answer_relevancy": 0.889,
+    "context_precision_at_1": 1.0,
+    "context_recall_at_3": 1.0,
+    "citation_validity": 1.0,
+    "guardrail_block_rate": 1.0,
+    "p95_latency_ms": 18,
+    "est_cost_per_1k_usd": 0.0,
+    "sample_count": 6
+  }
+}
